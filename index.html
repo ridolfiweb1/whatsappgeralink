@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Link para WhatsApp</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Gerador de Link para WhatsApp</h1>
+        <div class="input-group">
+            <label for="phone">Número de Telefone (com código do país)</label>
+            <input type="text" id="phone" placeholder="Ex: 5511999999999">
+        </div>
+        <div class="input-group">
+            <label for="message">Mensagem</label>
+            <textarea id="message" placeholder="Olá!">Olá!</textarea>
+        </div>
+        <button id="generate-btn">Gerar Link</button>
+        <div class="output-group" style="display: none;">
+            <input type="text" id="generated-link" readonly>
+            <button id="copy-btn">Copiar</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
